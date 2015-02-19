@@ -42,5 +42,10 @@ GND | 12
 6 | 7
 5 | 8
 4 | 9
-3 | 11
+**3** | **11***
 2 | 10
+
+**Note the pattern change of the pin number for the Main Right PCB*
+
+**Warning: failing to correctly connect the PCBs according to the previous table may result in
+permanent damage to Arduino.**
