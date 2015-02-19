@@ -14,3 +14,4 @@ Parts:
 * 4x Self-threading screws (2,9mm x 9mm)
 * 3x Self-threading screws (2,9mm x 6mm)
 * 1x Anti-slip pad
+![Kit content](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f00.jpg)
