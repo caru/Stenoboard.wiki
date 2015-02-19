@@ -1,0 +1,1 @@
+# Full kit with assembled electronics - Assembly Manual
