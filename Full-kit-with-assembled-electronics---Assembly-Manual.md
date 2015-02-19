@@ -139,3 +139,35 @@ dab of glue inside the hole before tightening the screw.
 * Do the same for the Main Right PCB with 4x 13mm screws.
 * Push all the cables below the top of the frame.
 * Place the Vowels keys in the frame and tighten the 2x 13mm screws.
+
+### Step 7 – Assemble Left Frame
+Parts:
+* Electronics
+* 1x Left Vowels keys
+* Left Frame
+* 2x Self-threading screws (2,9mm x 9mm)
+* 6x Self-threading screws (2,9mm x 13mm)
+
+To do:
+* Place the Left Vowels PCB in the Left Frame and tighten the 9mm screws.
+* Do the same for the Main Left PCB with 4x 13mm screws.
+* Place the Vowels keys in the frame and tighten 2x 13mm screws.
+
+### Step 8 – Final assembly
+Parts:
+* Frames assembled in Step 6 and Step 7
+* 2x Consonants keys
+* 2x Number keys
+* 8x Self-threading screws (2,9mm x 13mm)
+
+To do:
+* Place the Consonants keys and Number keys on top of the left frame and tighten the screws, and do the
+same for right frame. Make sure that wires and cables do not touch the keys above them, otherwise
+some of the keys may require more force to trigger them.
+
+Congratulations! You now have an assembled Stenoboard and can connect it to your PC.
+
+Don't forget to install the [http://arduino.cc/en/Main/Software#toc2](Arduino IDE) before connecting Stenoboard; if you don't, it is possible Stenoboard may only work in NKRO-emulation mode and it may not be possible to
+update the firmware in the future.
+If that happens to you, you can fix it by changing to a different USB port, or by restoring your
+computer to a previous restore point.
