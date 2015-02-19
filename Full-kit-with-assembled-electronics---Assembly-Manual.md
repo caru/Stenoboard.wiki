@@ -120,3 +120,22 @@ Main Left pin | Main Right pin
 
 **Warning: failing to correctly connect the PCBs according to the previous table may result in
 permanent damage to Arduino.**
+
+## Step 6 – Assemble Right Frame
+Parts:
+* Electronics
+* 1x Right Vowels keys
+* Right Frame
+* 3x Self-threading screws (2,9mm x 6mm)
+* 2x Self-threading screws (2,9mm x 9mm)
+* 6x Self-threading screws (2,9mm x 13mm)
+
+To do:
+* Place Arduino on the bottom of the Right Frame and tighten the 6mm screws.
+**IMPORTANT: DO NOT tighten them too much but very lightly or the screws will strip the holes; please follow
+this advice for all screws in this and subsequent steps.** If you do strip any hole, you can put a
+dab of glue inside the hole before tightening the screw.
+* Place the Right Vowels PCB in the Right Frame and tighten the 9mm screws.
+* Do the same for the Main Right PCB with 4x 13mm screws.
+* Push all the cables below the top of the frame.
+* Place the Vowels keys in the frame and tighten the 2x 13mm screws.
