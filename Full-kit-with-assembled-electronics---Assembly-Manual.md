@@ -1,1 +1,1 @@
-# Full kit with assembled electronics - Assembly Manual
+## Step 1 - Check that nothing is missing
