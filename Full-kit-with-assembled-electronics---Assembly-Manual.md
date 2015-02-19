@@ -23,10 +23,11 @@ Parts:
 * Arduino
 * 13x Male to Female header cables
 * 2x 7 pins Stackable Bend Male Headers
+
 To do:
-If you place the Main Right PCB in front of you, you can see a 13 pins headers on the top right.
+* If you place the Main Right PCB in front of you, you can see a 13 pins headers on the top right.
 Pins are enumerated from 0 to 12, starting from the left.
-Connect Arduino to the Main Right PCB according to the following table:
+* Connect Arduino to the Main Right PCB according to the following table:
 
 Arduino pin | Main Right pin
 --- | ---
