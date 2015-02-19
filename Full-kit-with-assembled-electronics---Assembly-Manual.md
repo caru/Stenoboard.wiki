@@ -49,3 +49,25 @@ GND | 12
 
 **Warning: failing to correctly connect the PCBs according to the previous table may result in
 permanent damage to Arduino.**
+
+### Step 3 – Connect Main Left PCB to Left Vowels PCB
+Parts:
+* Main Left PCB
+* Vowels PCB
+* 3x Female to Female header cables
+
+To do:
+* If you place the Main Left PCB in front of you, you can see a 3 pins headers on the bottom right.
+Pins are enumerated from 0 to 2, starting from the left.
+Similarly, on the Vowels PCB, you can see a 3 pins headers on the top, and pins are enumerated
+from 0 to 2, starting from the left.
+* Connect the Main Left PCB to the Vowels PCB according to the following table:
+
+Main Left pin | Left Vowels pin
+--- | ---
+0 | 0
+1 | 1
+2 | 2
+
+**Warning: failing to correctly connect the PCBs according to the previous table may result in
+permanent damage to Arduino.**
