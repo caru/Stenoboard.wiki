@@ -14,4 +14,32 @@ Parts:
 * 4x Self-threading screws (2,9mm x 9mm)
 * 3x Self-threading screws (2,9mm x 6mm)
 * 1x Anti-slip pad
+
 ![Kit content](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f00.jpg)
+
+### Step 2 – Connect Main Right PCB to Arduino
+Parts:
+* Main Right PCB
+* Arduino
+* 13x Male to Female header cables
+* 2x 7 pins Stackable Bend Male Headers
+To do:
+If you place the Main Right PCB in front of you, you can see a 13 pins headers on the top right.
+Pins are enumerated from 0 to 12, starting from the left.
+Connect Arduino to the Main Right PCB according to the following table:
+
+Arduino pin | Main Right pin
+--- | ---
+GND | 12
+13  | 0
+12  | 1
+11  | 2
+10  | 3
+9 | 4
+8 | 5
+7 | 6
+6 | 7
+5 | 8
+4 | 9
+3 | 11
+2 | 10
