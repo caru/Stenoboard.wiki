@@ -1,1 +1,1 @@
-## Step 1 - Check that nothing is missing
+### Step 1 - Check that nothing is missing
