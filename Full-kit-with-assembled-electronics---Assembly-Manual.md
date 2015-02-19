@@ -71,3 +71,52 @@ Main Left pin | Left Vowels pin
 
 **Warning: failing to correctly connect the PCBs according to the previous table may result in
 permanent damage to Arduino.**
+
+### Step 4 – Connect Main Left PCB to Left Vowels PCB
+Parts:
+* Main Right PCB
+* Right Vowels PCB
+* 3x Female to Female header cables
+
+To do:
+* Connect the Vowels PCB to the Main Right PCB according to the following table:
+
+Main Right pin | Right Vowels pin
+--- | ---
+0 | 0
+1 | 1
+2 | 2
+
+**Warning: failing to correctly connect the PCBs according to the previous table may result in
+permanent damage to Arduino.**
+
+### Step 5 – Connect Main Left PCB to Main Right PCB
+Parts:
+* Main Right PCB
+* Main Left PCB
+* 1x White Alarm cable
+* 8x Self-threading screws (2,9mm x 13mm)
+
+To do:
+* If you place the Main Left PCB in front of you, you can see a 11 pins headers on the top right. Pins
+are enumerated from 0 to 10, starting from the left.
+Similarly, on the Main Right PCB, you can see a 11 pins headers on the top left, and pins are
+enumerated from 0 to 10, starting from the left.
+* Connect the two PCBs with the white alarm cable according to the following table:
+
+Main Left pin | Main Right pin
+--- | ---
+0 | 0
+1 | 1
+2 | 2
+3 | 3
+4 | 4
+5 | 5
+6 | 6
+7 | 7
+8 | 8
+9 | 9
+10 | 10
+
+**Warning: failing to correctly connect the PCBs according to the previous table may result in
+permanent damage to Arduino.**
