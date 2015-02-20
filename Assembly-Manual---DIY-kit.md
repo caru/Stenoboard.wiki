@@ -69,10 +69,10 @@ To do:
 
 IMG03
 
-Cut one colored wire on both ends, as it is not needed.
-Strip 2 mm of insulation from the remaining colored wires and crimp the female crimps with the
+* Cut one colored wire on both ends, as it is not needed.
+* Strip 2 mm of insulation from the remaining colored wires and crimp the female crimps with the
 help of a plier or a crimping tool.
-Put the female crimps in the 6x and 5x crimp housings, making sure to follow the same wire order
+* Put the female crimps in the 6x and 5x crimp housings, making sure to follow the same wire order
 on both ends.
 
 IMG04
@@ -87,4 +87,4 @@ To do:
 IMG05
 
 You now have a full kit with assembled electronics. To finish the assembly of your Stenoboard,
-please follow [“Full kit with assembled electronics - Assembly Manual”](https://github.com/caru/Stenoboard/wiki/Full-kit-with-assembled-electronics---Assembly-Manual).
+please follow [Full kit with assembled electronics - Assembly Manual](https://github.com/caru/Stenoboard/wiki/Full-kit-with-assembled-electronics---Assembly-Manual).
