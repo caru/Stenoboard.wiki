@@ -21,3 +21,22 @@ that IDE installation was successful.
 ### Function Keys
 Stenoboard has two functions keys at the left of the left consonants keyboard. Starting from the top,
 they are Fn1 and Fn2
+
+IMG00
+
+### Change communication protocol
+To change communication protocol, you can use the following commands:
+
+| Command | Communication mode |
+| --- | --- |
+| Fn1 + PH-PB | NKRO Keyboard emulation mode (default) |
+| Fn1 + PH-G | Gemini PR protocol mode |
+| Fn1 + PH-B | TX Bolt protocol mode |
+
+### Change LED intensity / turn off LED
+To change LEDs intensity or to turn LEDs off, you can use the following commands:
+
+| Command | LED adjustment |
+| --- | --- |
+| Fn1 + Fn2 + HR-P | LED intensity up |
+| Fn1 + Fn2 + HR-F | LED intensity down |
