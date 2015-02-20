@@ -37,10 +37,11 @@ Parts:
 * 2x 11 pins Bend Male Headers
 * 4x 3 pins Bend Male Headers
 * 4x Steno PCBs
+
 To do:
 * Assemble all components according to the pictures and instructions below.
 
-IMG00
+![](https://s3.amazonaws.com/utopen/img/wiki/diy/d00.jpg)
 
 * Diodes are directional, and the black band should be positioned over the white band drawn on the
 board.
@@ -48,9 +49,9 @@ board.
 * The 3 diodes in the following picture should take as little space as possible below the board, so
 before soldering please bend diode legs as shown.
 
-IMG01
+![](https://s3.amazonaws.com/utopen/img/wiki/diy/d01.jpg)
 
-IMG02
+![](https://s3.amazonaws.com/utopen/img/wiki/diy/d02.jpg)
 
 * The 3-pins connectors should be mounted below the boards. Please note that Left Vowels and Right
 Vowels board are identical.
@@ -67,7 +68,7 @@ To do:
 * Strip the white insulation from the 4-5 centimeters / 2 inchs.
 * You can optionally roll the wire around a 6-10 mm rod to give it a spring shape.
 
-IMG03
+![](https://s3.amazonaws.com/utopen/img/wiki/diy/d03.jpg)
 
 * Cut one colored wire on both ends, as it is not needed.
 * Strip 2 mm of insulation from the remaining colored wires and crimp the female crimps with the
@@ -75,7 +76,7 @@ help of a plier or a crimping tool.
 * Put the female crimps in the 6x and 5x crimp housings, making sure to follow the same wire order
 on both ends.
 
-IMG04
+![](https://s3.amazonaws.com/utopen/img/wiki/diy/d04.jpg)
 
 ### Step 4 – Glue Number Bar Spacer
 Parts:
@@ -84,7 +85,7 @@ Parts:
 To do:
 * Glue with super glue as shown in the following picture.
 
-IMG05
+![](https://s3.amazonaws.com/utopen/img/wiki/diy/d05.jpg)
 
 You now have a full kit with assembled electronics. To finish the assembly of your Stenoboard,
 please follow [Full kit with assembled electronics - Assembly Manual](https://github.com/caru/Stenoboard/wiki/Full-kit-with-assembled-electronics---Assembly-Manual).
