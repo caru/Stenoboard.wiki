@@ -64,6 +64,7 @@ Parts:
 * 22x Female Crimp
 * 2x 6 pins Crimp Housings
 * 2x 5pins Crimp Housings
+
 To do:
 * Strip the white insulation from the 4-5 centimeters / 2 inchs.
 * You can optionally roll the wire around a 6-10 mm rod to give it a spring shape.
@@ -82,6 +83,7 @@ on both ends.
 Parts:
 * 2x Number keys
 * 2x Bar Button Spacer
+
 To do:
 * Glue with super glue as shown in the following picture.
 
