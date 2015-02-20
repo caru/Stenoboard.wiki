@@ -94,6 +94,8 @@ Main Right pin | Right Vowels pin
 **Warning: failing to correctly connect the PCBs according to the previous table may result in
 permanent damage to Arduino.**
 
+![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f03.jpg)
+
 ### Step 5 – Connect Main Left PCB to Main Right PCB
 Parts:
 * Main Right PCB
@@ -125,6 +127,8 @@ Main Left pin | Main Right pin
 **Warning: failing to correctly connect the PCBs according to the previous table may result in
 permanent damage to Arduino.**
 
+![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f04.jpg)
+
 ## Step 6 – Assemble Right Frame
 Parts:
 * Electronics
@@ -139,10 +143,20 @@ To do:
 **IMPORTANT: DO NOT tighten them too much but very lightly or the screws will strip the holes; please follow
 this advice for all screws in this and subsequent steps.** If you do strip any hole, you can put a
 dab of glue inside the hole before tightening the screw.
+
+![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f05.jpg)
+
 * Place the Right Vowels PCB in the Right Frame and tighten the 9mm screws.
 * Do the same for the Main Right PCB with 4x 13mm screws.
 * Push all the cables below the top of the frame.
+
+![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f06.jpg)
+
+![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f07.jpg)
+
 * Place the Vowels keys in the frame and tighten the 2x 13mm screws.
+
+![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f08.jpg)
 
 ### Step 7 – Assemble Left Frame
 Parts:
@@ -155,7 +169,12 @@ Parts:
 To do:
 * Place the Left Vowels PCB in the Left Frame and tighten the 9mm screws.
 * Do the same for the Main Left PCB with 4x 13mm screws.
+
+![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f09.jpg)
+
 * Place the Vowels keys in the frame and tighten 2x 13mm screws.
+
+![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f10.jpg)
 
 ### Step 8 – Final assembly
 Parts:
@@ -168,6 +187,8 @@ To do:
 * Place the Consonants keys and Number keys on top of the left frame and tighten the screws, and do the
 same for right frame. Make sure that wires and cables do not touch the keys above them, otherwise
 some of the keys may require more force to trigger them.
+
+![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f11.jpg)
 
 Congratulations! You now have an assembled Stenoboard and can connect it to your PC.
 
