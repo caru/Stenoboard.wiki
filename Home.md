@@ -1,3 +1,4 @@
 Welcome to the Stenoboard wiki! Here you can find information about assembly and usage of Stenoboard, the open source stenographic keyboard.
 
 * [Assembly Manual - Full kit with assembled electronics](https://github.com/caru/Stenoboard/wiki/Full-kit-with-assembled-electronics---Assembly-Manual)
+* [Assembly Manual - DIY kit](https://github.com/caru/Stenoboard/wiki/Assembly-Manual---DIY-kit)
