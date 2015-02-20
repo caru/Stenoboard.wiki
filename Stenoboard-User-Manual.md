@@ -34,7 +34,7 @@ To change communication protocol, you can use the following commands:
 | Fn1 + PH-B | TX Bolt protocol mode |
 
 ### Change LED intensity / turn off LED
-To change LEDs intensity or to turn LEDs off, you can use the following commands:
+To change LEDs intensity or to turn the LEDs off, you can use the following commands:
 
 | Command | LED adjustment |
 | --- | --- |
