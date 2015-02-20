@@ -50,6 +50,8 @@ GND | 12
 **Warning: failing to correctly connect the PCBs according to the previous table may result in
 permanent damage to Arduino.**
 
+![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f01.jpg)
+
 ### Step 3 – Connect Main Left PCB to Left Vowels PCB
 Parts:
 * Main Left PCB
@@ -71,6 +73,8 @@ Main Left pin | Left Vowels pin
 
 **Warning: failing to correctly connect the PCBs according to the previous table may result in
 permanent damage to Arduino.**
+
+![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f02.jpg)
 
 ### Step 4 – Connect Main Left PCB to Left Vowels PCB
 Parts:
