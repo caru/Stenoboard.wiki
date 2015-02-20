@@ -20,7 +20,7 @@ that IDE installation was successful.
 
 ### Function Keys
 Stenoboard has two functions keys at the left of the left consonants keyboard. Starting from the top,
-they are Fn1 and Fn2, as highlighted in the picture below.
+they are **Fn1** and **Fn2**, as highlighted in the picture below.
 
 ![](https://s3.amazonaws.com/utopen/img/wiki/user_manual/fn.jpg)
 
