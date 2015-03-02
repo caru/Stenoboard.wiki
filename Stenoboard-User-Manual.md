@@ -44,7 +44,7 @@ To change LEDs intensity or to turn the LEDs off, you can use the following comm
 ### Change key mappings in NKRO mode
 It is very easy to modify the mapping so that you can reassign keys to whatever you need!
 
-At line 106 of the StenoFW, you can find the following table:
+In the StenoFW code, you can find the following table:
 
     char qwertyMapping[ROWS][COLS] = {
       {'q', 'w', 'e', 'r', 't', ' '},
