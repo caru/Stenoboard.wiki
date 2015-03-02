@@ -43,21 +43,27 @@ To change LEDs intensity or to turn the LEDs off, you can use the following comm
 
 ### Change key mappings in NKRO mode
 It is very easy to modify the mapping so that you can reassign keys to whatever you need!
+
 At line 106 of the StenoFW, you can find the following table:
-  char qwertyMapping[ROWS][COLS] = {
-    {'q', 'w', 'e', 'r', 't', ' '},
-    {'a', 's', 'd', 'f', 'g', ' '},
-    {'c', 'v', 'n', 'm', '3', ' '},
-    {'u', 'i', 'o', 'p', '[', ' '},
-    {'j', 'k', 'l', ';', '\'', ' '}
-  };
+
+    char qwertyMapping[ROWS][COLS] = {
+      {'q', 'w', 'e', 'r', 't', ' '},
+      {'a', 's', 'd', 'f', 'g', ' '},
+      {'c', 'v', 'n', 'm', '3', ' '},
+      {'u', 'i', 'o', 'p', '[', ' '},
+      {'j', 'k', 'l', ';', '\'', ' '}
+    };
+
 You can change the keys there, save and then upload the firmware to your Stenoboard.
-For example 'q' and 'a' will both be interpreted as 'S' by Plover, so you can change 'q' to another key. If you need special keys, you can use a constant from this list: http://arduino.cc/en/Reference/KeyboardModifiers
-For example, to update the mapping to send a CTRL press instead of 'q' press, you would substitute 'q' with KEY_RIGHT_CTRL. Then the table will look like this:
-  char qwertyMapping[ROWS][COLS] = {
-    {KEY_RIGHT_CTRL, 'w', 'e', 'r', 't', ' '},
-    {'a', 's', 'd', 'f', 'g', ' '},
-    {'c', 'v', 'n', 'm', '3', ' '},
-    {'u', 'i', 'o', 'p', '[', ' '},
-    {'j', 'k', 'l', ';', '\'', ' '}
-  };
+
+For example, 'q' and 'a' will both be interpreted as 'S' by Plover, so you can change 'q' to another key. If you need special keys, you can use a constant from this list: http://arduino.cc/en/Reference/KeyboardModifiers
+
+For instance, to update the mapping to send a CTRL press instead of 'q' press, you would substitute 'q' with KEY_RIGHT_CTRL. Then the table will look like this:
+
+    char qwertyMapping[ROWS][COLS] = {
+      {KEY_RIGHT_CTRL, 'w', 'e', 'r', 't', ' '},
+      {'a', 's', 'd', 'f', 'g', ' '},
+      {'c', 'v', 'n', 'm', '3', ' '},
+      {'u', 'i', 'o', 'p', '[', ' '},
+      {'j', 'k', 'l', ';', '\'', ' '}
+    };
