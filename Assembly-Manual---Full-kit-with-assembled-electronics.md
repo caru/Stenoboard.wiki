@@ -192,9 +192,9 @@ some of the keys may require more force to trigger them.
 
 Congratulations! You now have an assembled Stenoboard and can connect it to your PC.
 
-Don't forget to install the [http://arduino.cc/en/Main/Software#toc2](Arduino IDE) before connecting Stenoboard; if you don't, it is possible Stenoboard may only work in NKRO-emulation mode and it may not be possible to
+Don't forget to install the [Arduino IDE](http://arduino.cc/en/Main/Software#toc2) before connecting Stenoboard; if you don't, it is possible Stenoboard may only work in NKRO-emulation mode and it may not be possible to
 update the firmware in the future.
 If that happens to you, you can fix it by changing to a different USB port, or by restoring your
 computer to a previous restore point.
 
-And finally, don't forget to check the [https://github.com/caru/Stenoboard/wiki/Stenoboard-User-Manual](User Manaul)!
+And finally, don't forget to check the [User Manual](https://github.com/caru/Stenoboard/wiki/Stenoboard-User-Manual)!
