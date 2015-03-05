@@ -90,4 +90,4 @@ To do:
 ![](https://s3.amazonaws.com/utopen/img/wiki/diy/d05.jpg)
 
 You now have a full kit with assembled electronics. To finish the assembly of your Stenoboard,
-please follow [Full kit with assembled electronics - Assembly Manual](https://github.com/caru/Stenoboard/wiki/Full-kit-with-assembled-electronics---Assembly-Manual).
+please follow [Full kit with assembled electronics - Assembly Manual](https://github.com/caru/Stenoboard/wiki/Assembly-Manual---Full-kit-with-assembled-electronics).
