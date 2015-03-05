@@ -196,3 +196,5 @@ Don't forget to install the [http://arduino.cc/en/Main/Software#toc2](Arduino ID
 update the firmware in the future.
 If that happens to you, you can fix it by changing to a different USB port, or by restoring your
 computer to a previous restore point.
+
+And finally, don't forget to check the [https://github.com/caru/Stenoboard/wiki/Stenoboard-User-Manual](User Manaul)!
