@@ -197,4 +197,4 @@ update the firmware in the future.
 If that happens to you, you can fix it by changing to a different USB port, or by restoring your
 computer to a previous restore point.
 
-And finally, don't forget to check the [User Manual](https://github.com/caru/Stenoboard/wiki/Stenoboard-User-Manual)!
+And finally, don't forget to check the [Stenoboard User Manual](https://github.com/caru/Stenoboard/wiki/Stenoboard-User-Manual)!
