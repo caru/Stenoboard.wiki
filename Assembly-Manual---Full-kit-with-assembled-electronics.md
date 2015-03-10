@@ -140,6 +140,7 @@ Parts:
 
 To do:
 * Now that you have all the electronics connected, you can try to test that they work correctly by plugging them in with a micro USB cable. If you are a Windows user, don't forget to install the [Arduino IDE](http://arduino.cc/en/Main/Software#toc2) before connecting Stenoboard, as explained at the end of this manual.
+Wait till the two LEDs light up, and than try to press some keys. If it works, you will see some letters appears on the screen for all keys, except the ones on the leftmost column of the left keyboard.
 
 * Place Arduino on the bottom of the Right Frame and tighten the 6mm screws.
 **IMPORTANT: DO NOT tighten them too much but very lightly or the screws will strip the holes; please follow
@@ -194,7 +195,7 @@ some of the keys may require more force to trigger them.
 
 Congratulations! You now have an assembled Stenoboard and can connect it to your PC.
 
-Don't forget to install the [Arduino IDE](http://arduino.cc/en/Main/Software#toc2) before connecting Stenoboard; if you don't, it is possible Stenoboard may only work in NKRO-emulation mode and it may not be possible to
+If you are a Windows user, don't forget to install the [Arduino IDE](http://arduino.cc/en/Main/Software#toc2) before connecting Stenoboard; if you don't, it is possible Stenoboard may only work in NKRO-emulation mode and it may not be possible to
 update the firmware in the future.
 If that happens to you, you can fix it by changing to a different USB port, or by restoring your
 computer to a previous restore point.
