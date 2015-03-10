@@ -139,6 +139,8 @@ Parts:
 * 6x Self-threading screws (2,9mm x 13mm)
 
 To do:
+* Now that you have all the electronics connected, you can try to test that they work correctly by plugging them in with a micro USB cable. If you are a Windows user, don't forget to install the [Arduino IDE](http://arduino.cc/en/Main/Software#toc2) before connecting Stenoboard, as explained at the end of this manual.
+
 * Place Arduino on the bottom of the Right Frame and tighten the 6mm screws.
 **IMPORTANT: DO NOT tighten them too much but very lightly or the screws will strip the holes; please follow
 this advice for all screws in this and subsequent steps.** If you do strip any hole, you can put a
