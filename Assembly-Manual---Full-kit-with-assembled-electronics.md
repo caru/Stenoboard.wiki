@@ -151,7 +151,7 @@ dab of glue inside the hole before tightening the screw.
 ![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f05.jpg)
 
 * Place the Right Vowels PCB in the Right Frame and tighten the 9mm screws. Please note that the casing has an overhanging lip and there is more room underneath for the vowels PCB.
-* Do the same for the Main Right PCB with 4x 13mm screws. It might be useful to insert two of the screws very loosely (just screwing in a few turns so they are mostly sticking out a long way) to help anchoring the board and to make it easier to get the wires into place.
+* Do the same for the Main Right PCB with 4x 13mm screws. It might be useful to insert two of the screws very loosely (just screwing in a few turns so they are mostly sticking out a long way) to help anchoring the board and to make it easier to get the wires into place. Please use care when tightening these screws to avoid breaking them.
 * Push all the cables below the top of the frame.
 
 ![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f06.jpg)
