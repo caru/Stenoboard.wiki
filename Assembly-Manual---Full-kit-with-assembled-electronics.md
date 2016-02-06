@@ -77,7 +77,7 @@ permanent damage to Arduino.**
 
 ![](https://s3.amazonaws.com/utopen/img/wiki/assembled_electronics/f02.jpg)
 
-### Step 4 – Connect Main Left PCB to Left Vowels PCB
+### Step 4 – Connect Main Right PCB to Right Vowels PCB
 Parts:
 * Main Right PCB
 * Right Vowels PCB
