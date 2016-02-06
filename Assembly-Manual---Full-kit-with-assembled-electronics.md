@@ -28,6 +28,7 @@ To do:
 * If you place the Main Right PCB in front of you, you can see a 13 pins headers on the top right.
 Pins are enumerated from 0 to 12, starting from the left.
 * Please note that the wires colors are usually different than those in the photos.
+* Note that you probably want to do this with the Main Right PCB below the Arduino rather than above; if the jumper cables point away from the Arduino rather than towards its center, you won't be able to fit it into the frame properly.
 * Connect Arduino to the Main Right PCB according to the following table:
 
 Arduino pin | Main Right pin
