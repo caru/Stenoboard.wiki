@@ -6,21 +6,20 @@ Parts:
 * 1x Alarm Cable White 12 Core 1,1 m
 * 2x 3mm LED
 * 2x 1K resistor, ¼ W
-* 1x 13-pins Bend Male Header
-* 2x 11 pins Bend Male Headers
-* 4x 3 pins Bend Male Headers
-* 19x Female to Female Headers Cable
-* 22x Female Crimp
-* 2x 6 pins Crimp Housings
-* 2x 5 pins Crimp Housings
-* 2x 7 pins Stackable Bend Male Headers
-* 4x Steno PCBs
-* 1x Stenoboard
+* 1x 13 pins Bend Male Dupont Header
+* 2x 12 pins Bend Male Dupont Headers
+* 4x  3 pins Bend Male Dupont Headers
+* 2x  7 pins Stackable Bend Male Dupont Headers (like the normal bend ones, but with both sides being long, to connect two female sides together without soldering)
+* 1x 13 pins Female to Female Dupont Headers Cable
+* 2x  3 pins Female to Female Dupont Headers Cable
+* 24x Female Dupont Crimp
+* 4x 6 pins Dupont Crimp Dupont Housings
+* 4x [Steno PCBs](https://github.com/caru/StenoPCB)
 * 20x Self-threading screws (2,9mm x 13mm)
 * 4x Self-threading screws (2,9mm x 9mm)
 * 3x Self-threading screws (2,9mm x 6mm)
 * 1x Anti-slip pad
-* 1x Left frame
+* 1x Left frame ([this and the following can be 3D printed](https://github.com/caru/StenoboardPCB))
 * 1x Right frame
 * 2x Consonants keys
 * 2x Vowels keys
@@ -33,9 +32,9 @@ Parts:
 * 30x Diode 1N4148-B
 * 2x 3mm LED
 * 2x 1K resistor, ¼ W
-* 1x 13-pins Bend Male Header
-* 2x 11 pins Bend Male Headers
-* 4x 3 pins Bend Male Headers
+* 1x 13-pins Bend Male Dupont Header
+* 2x 12 pins Bend Male Dupont Headers
+* 4x  3 pins Bend Male Dupont Headers
 * 4x Steno PCBs
 
 To do:
@@ -61,9 +60,8 @@ LED symbol drawn on the PCB.
 ### Step 3 – Assemble Left-Right Cable
 Parts:
 * 1x Alarm Cable White 12 Core 1,1 m
-* 22x Female Crimp
-* 2x 6 pins Crimp Housings
-* 2x 5pins Crimp Housings
+* 24x Female Dupont Crimp
+* 4x 6 pins Dupont Crimp Housings
 
 To do:
 * Strip the white insulation from the 4-5 centimeters / 2 inchs.
@@ -71,10 +69,9 @@ To do:
 
 ![](https://s3.amazonaws.com/utopen/img/wiki/diy/d03.jpg)
 
-* Cut one colored wire on both ends, as it is not needed.
-* Strip 2 mm of insulation from the remaining colored wires and crimp the female crimps with the
-help of a plier or a crimping tool.
-* Put the female crimps in the 6x and 5x crimp housings, making sure to follow the same wire order
+* Strip 2 mm of insulation from the colored wires and crimp the female crimps with the
+help of a plier or a dupont crimping tool.
+* Put the female crimps in the 6x 5x crimp housings, making sure to follow the same wire order
 on both ends.
 
 ![](https://s3.amazonaws.com/utopen/img/wiki/diy/d04.jpg)
