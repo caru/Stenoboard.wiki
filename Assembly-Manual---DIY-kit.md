@@ -13,7 +13,7 @@ Parts:
 * 1x 13 pins Female to Female Dupont Headers Cable
 * 2x  3 pins Female to Female Dupont Headers Cable
 * 24x Female Dupont Crimp
-* 4x 6 pins Dupont Crimp Dupont Housings
+* 4x 6 pins Dupont Crimp Housings
 * 4x [Steno PCBs](https://github.com/caru/StenoPCB)
 * 20x Self-threading screws (2,9mm x 13mm)
 * 4x Self-threading screws (2,9mm x 9mm)
